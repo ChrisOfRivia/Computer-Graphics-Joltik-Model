@@ -28,10 +28,6 @@ cmake --build build --config Release
 
 CMake uses the root `vcpkg.json` manifest to install Assimp. Other libraries (GLFW, GLM, GLAD, and ImGui) are fetched during CMake configuration. Run `build\src\CG.exe`; CMake copies the required `resources` directory beside it. The release ZIP also includes the runtime DLLs installed by vcpkg.
 
-## Create a release
-
-Pushing a version tag such as `v1.0.0` triggers the Windows release workflow. It builds the app and attaches `CG-Windows-x64.zip` to a GitHub Release. The archive contains `CG.exe` and the required `resources` folder.
-
 ## Controls
 
 See the on-screen ImGui panel for the available controls.
